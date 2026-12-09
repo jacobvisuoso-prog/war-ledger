@@ -185,4 +185,12 @@ render();
 for(const c of Object.values(db.catalog)){if(c.faction==='Tyranids'&&c.name.toLowerCase()==='lictor'){c.stats={...c.stats,W:'6'};c.woundSource='11th-edition NewRecruit and Wahapedia, cross-checked 9 Dec 2026';}}
 const maxLictorFix=max251;max251=function(u){const c=db.catalog[u.key];if(c?.faction==='Tyranids'&&c.name.toLowerCase()==='lictor')return 6;return maxLictorFix(u);};
 render();
+
+/* Monster wound correction: one-time migration, retains current battle state. */
+const woundFix27={"emissary":{"W":"16","threshold":5,"source":"New Recruit and Tactical Reroll, 11th edition"},"assimilator":{"W":"16","threshold":5,"source":"New Recruit and Tactical Reroll, 11th edition"},"exocrine":{"W":"14","threshold":5,"source":"New Recruit and Wahapedia, 11th edition"},"screamer":{"W":"10","source":"Tactical Reroll and W40K Damage, 11th edition"}};
+const validateW27=validatePack;validatePack=function(p){const next=validateW27(p);for(const u of p.units){if(typeof u.woundSource==='string')next[u.key].woundSource=u.woundSource;if(Number.isInteger(u.damageThreshold)&&u.damageThreshold>0)next[u.key].damageThreshold=u.damageThreshold;}return next;};
+if(!db.monsterWoundsRevision4){for(const [key,x] of Object.entries(woundFix27)){const c=db.catalog[key];if(!c||c.faction!=='Tyranids')continue;c.stats={...c.stats,W:x.W};c.woundSource=x.source+'; checked 9 Dec 2026 (secondary references)';if(x.threshold)c.damageThreshold=x.threshold;for(const l of db.lists){for(const u of l.units.filter(u=>u.key===key)){const st=db.games[l.id]?.units?.[u.id];if(!st)continue;if(st.max251!=null)st.max251=Number(x.W);if(st.modelWounds?.[0]>Number(x.W))st.modelWounds[0]=Number(x.W);}}}db.monsterWoundsRevision4=true;}
+const stateW27=state251;state251=function(u){const st=stateW27(u),c=db.catalog[u.key];if(st.threshold251===undefined&&c?.damageThreshold){st.threshold251=c.damageThreshold;st.thresholdNote251='Subtract 1 from hit rolls while damaged.';}return st;};
+const profileW27=profile23;profile23=function(c){return profileW27(c)+(c.woundSource?'<p class="muted">Wounds: '+esc(c.woundSource)+'</p>':'');};
+render();
 </script></body></html>
