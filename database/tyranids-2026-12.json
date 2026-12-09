@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "war-ledger-faction",
   "faction": "Tyranids",
-  "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 2",
+  "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 3",
   "source": "https://40k-rules.warhammer-community.com/en/tyranids",
   "units": [
     {
@@ -435,7 +435,11 @@
       "name": "Lictor",
       "models": 1,
       "category": "Other units",
-      "points": 60
+      "points": 60,
+      "stats": {
+        "W": "6"
+      },
+      "profileSource": "Lictor wounds cross-checked against 11th-edition NewRecruit and Wahapedia, 9 Dec 2026 (secondary references; official Codex not inspected)"
     },
     {
       "key": "neurogaunts-11",
