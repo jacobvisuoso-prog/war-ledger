@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "war-ledger-faction",
   "faction": "Tyranids",
-  "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 3",
+  "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 4",
   "source": "https://40k-rules.warhammer-community.com/en/tyranids",
   "units": [
     {
@@ -743,7 +743,12 @@
           "Blast, Heavy"
         ]
       ],
-      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only"
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only",
+      "stats": {
+        "W": "14"
+      },
+      "woundSource": "New Recruit and Wahapedia, 11th edition; checked 9 Dec 2026 (secondary references)",
+      "damageThreshold": 5
     },
     {
       "key": "harpy-1",
@@ -828,7 +833,12 @@
           "If a monster or vehicle within 12 inches was hit by this weapon this turn, gain +2 to charge if ending engaged with that target."
         ]
       ],
-      "profileSource": "Faction Pack 1.4 p. 21 — ability amendment only"
+      "profileSource": "Faction Pack 1.4 p. 21 — ability amendment only",
+      "stats": {
+        "W": "16"
+      },
+      "woundSource": "New Recruit and Tactical Reroll, 11th edition; checked 9 Dec 2026 (secondary references)",
+      "damageThreshold": 5
     },
     {
       "key": "emissary",
@@ -839,7 +849,12 @@
       "tier": {
         "from": 2,
         "points": 280
-      }
+      },
+      "stats": {
+        "W": "16"
+      },
+      "woundSource": "New Recruit and Tactical Reroll, 11th edition; checked 9 Dec 2026 (secondary references)",
+      "damageThreshold": 5
     },
     {
       "key": "psychophage-1",
@@ -857,7 +872,11 @@
       "tier": {
         "from": 3,
         "points": 135
-      }
+      },
+      "stats": {
+        "W": "10"
+      },
+      "woundSource": "Tactical Reroll and W40K Damage, 11th edition; checked 9 Dec 2026 (secondary references)"
     },
     {
       "key": "sporocyst-1",
