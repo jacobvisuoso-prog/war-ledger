@@ -1,0 +1,711 @@
+{
+  "schema": 1,
+  "kind": "war-ledger-faction",
+  "faction": "Tyranids",
+  "version": "MFM 1.7 / 2026-12-09",
+  "source": "https://40k-rules.warhammer-community.com/en/tyranids",
+  "units": [
+    {
+      "key": "deathleaper-1",
+      "name": "Deathleaper",
+      "models": 1,
+      "category": "Characters",
+      "points": 80
+    },
+    {
+      "key": "old-one-eye-1",
+      "name": "Old One Eye",
+      "models": 1,
+      "category": "Characters",
+      "points": 140,
+      "leaderTargets": [
+        "Carnifexes"
+      ]
+    },
+    {
+      "key": "the-red-terror-1",
+      "name": "The Red Terror",
+      "models": 1,
+      "category": "Characters",
+      "points": 120,
+      "stats": {
+        "M": "10\"",
+        "T": "8",
+        "SV": "3+",
+        "W": "9",
+        "LD": "8+",
+        "OC": "3"
+      },
+      "weapons": [
+        [
+          "Gaping maw",
+          "Melee",
+          "1",
+          "2+",
+          "5",
+          "-",
+          "D3+2",
+          "Extra Attacks, Devastating Wounds, Precision"
+        ],
+        [
+          "Scything talons",
+          "Melee",
+          "12",
+          "2+",
+          "7",
+          "-2",
+          "2",
+          ""
+        ]
+      ],
+      "unique": true,
+      "profileSource": "Tyranids faction pack 1.4, pp. 7–8"
+    },
+    {
+      "key": "the-swarmlord-1",
+      "name": "The Swarmlord",
+      "models": 1,
+      "category": "Characters",
+      "points": 210,
+      "leaderTargets": [
+        "Tyrant Guard"
+      ]
+    },
+    {
+      "key": "broodlord-1",
+      "name": "Broodlord",
+      "models": 1,
+      "category": "Characters",
+      "points": 85,
+      "leaderTargets": [
+        "Genestealers"
+      ]
+    },
+    {
+      "key": "hive-tyrant-1",
+      "name": "Hive Tyrant",
+      "models": 1,
+      "category": "Characters",
+      "points": 195,
+      "leaderTargets": [
+        "Tyrant Guard"
+      ]
+    },
+    {
+      "key": "neurotyrant-1",
+      "name": "Neurotyrant",
+      "models": 1,
+      "category": "Characters",
+      "points": 120,
+      "leaderTargets": [
+        "Neurogaunts",
+        "Tyrant Guard",
+        "Zoanthropes"
+      ]
+    },
+    {
+      "key": "parasite-of-mortrex-1",
+      "name": "Parasite of Mortrex",
+      "models": 1,
+      "category": "Characters",
+      "points": 65
+    },
+    {
+      "key": "tervigon-1",
+      "name": "Tervigon",
+      "models": 1,
+      "category": "Characters",
+      "points": 150
+    },
+    {
+      "key": "prime",
+      "name": "Tyranid Prime with Lash Whip",
+      "models": 1,
+      "category": "Characters",
+      "points": 75,
+      "stats": {
+        "M": "10\"",
+        "T": "5",
+        "SV": "3+",
+        "W": "6",
+        "LD": "7+",
+        "OC": "1"
+      },
+      "weapons": [
+        [
+          "Rending claw",
+          "Melee",
+          "4",
+          "2+",
+          "8",
+          "-2",
+          "3",
+          ""
+        ],
+        [
+          "Lash whip",
+          "Melee",
+          "8",
+          "2+",
+          "4",
+          "-2",
+          "1",
+          "Extra Attacks"
+        ],
+        [
+          "Scything talons",
+          "Melee",
+          "6",
+          "2+",
+          "6",
+          "-2",
+          "2",
+          ""
+        ]
+      ],
+      "leaderTargets": [
+        "Hormagaunts",
+        "Termagants",
+        "Tyranid Warriors with Melee Bio-Weapons",
+        "Tyranid Warriors with Ranged Bio-Weapons"
+      ],
+      "profileSource": "Tyranids faction pack 1.4, pp. 9–10"
+    },
+    {
+      "key": "winged-hive-tyrant-1",
+      "name": "Winged Hive Tyrant",
+      "models": 1,
+      "category": "Characters",
+      "points": 185
+    },
+    {
+      "key": "winged-tyranid-prime-1",
+      "name": "Winged Tyranid Prime",
+      "models": 1,
+      "category": "Characters",
+      "points": 65,
+      "leaderTargets": [
+        "Gargoyles",
+        "Tyranid Warriors with Melee Bio-Weapons",
+        "Tyranid Warriors with Ranged Bio-Weapons"
+      ]
+    },
+    {
+      "key": "gargoyles-10",
+      "name": "Gargoyles",
+      "models": 10,
+      "category": "Battleline",
+      "points": 75
+    },
+    {
+      "key": "gargoyles-20",
+      "name": "Gargoyles",
+      "models": 20,
+      "category": "Battleline",
+      "points": 150
+    },
+    {
+      "key": "horm10",
+      "name": "Hormagaunts",
+      "models": 10,
+      "category": "Battleline",
+      "points": 70
+    },
+    {
+      "key": "horm20",
+      "name": "Hormagaunts",
+      "models": 20,
+      "category": "Battleline",
+      "points": 120
+    },
+    {
+      "key": "term10",
+      "name": "Termagants",
+      "models": 10,
+      "category": "Battleline",
+      "points": 55
+    },
+    {
+      "key": "termagants-20",
+      "name": "Termagants",
+      "models": 20,
+      "category": "Battleline",
+      "points": 110
+    },
+    {
+      "key": "tyrannocyte-1",
+      "name": "Tyrannocyte",
+      "models": 1,
+      "category": "Other units",
+      "points": 80,
+      "tier": {
+        "from": 4,
+        "points": 90
+      }
+    },
+    {
+      "key": "barbgaunts-5",
+      "name": "Barbgaunts",
+      "models": 5,
+      "category": "Other units",
+      "points": 50
+    },
+    {
+      "key": "barbgaunts-10",
+      "name": "Barbgaunts",
+      "models": 10,
+      "category": "Other units",
+      "points": 100
+    },
+    {
+      "key": "biovores-1",
+      "name": "Biovores",
+      "models": 1,
+      "category": "Other units",
+      "points": 60
+    },
+    {
+      "key": "biovores-2",
+      "name": "Biovores",
+      "models": 2,
+      "category": "Other units",
+      "points": 100
+    },
+    {
+      "key": "biovores-3",
+      "name": "Biovores",
+      "models": 3,
+      "category": "Other units",
+      "points": 140
+    },
+    {
+      "key": "genestealers-5",
+      "name": "Genestealers",
+      "models": 5,
+      "category": "Other units",
+      "points": 80,
+      "tier": {
+        "from": 3,
+        "points": 90
+      }
+    },
+    {
+      "key": "genestealers-10",
+      "name": "Genestealers",
+      "models": 10,
+      "category": "Other units",
+      "points": 150,
+      "tier": {
+        "from": 3,
+        "points": 160
+      }
+    },
+    {
+      "key": "hive-guard-3",
+      "name": "Hive Guard",
+      "models": 3,
+      "category": "Other units",
+      "points": 80,
+      "tier": {
+        "from": 3,
+        "points": 90
+      }
+    },
+    {
+      "key": "hive-guard-6",
+      "name": "Hive Guard",
+      "models": 6,
+      "category": "Other units",
+      "points": 160,
+      "tier": {
+        "from": 3,
+        "points": 170
+      }
+    },
+    {
+      "key": "lictor",
+      "name": "Lictor",
+      "models": 1,
+      "category": "Other units",
+      "points": 60
+    },
+    {
+      "key": "neurogaunts-11",
+      "name": "Neurogaunts",
+      "models": 11,
+      "category": "Other units",
+      "points": 45
+    },
+    {
+      "key": "neurogaunts-22",
+      "name": "Neurogaunts",
+      "models": 22,
+      "category": "Other units",
+      "points": 90
+    },
+    {
+      "key": "neurolictor-1",
+      "name": "Neurolictor",
+      "models": 1,
+      "category": "Other units",
+      "points": 80,
+      "tier": {
+        "from": 3,
+        "points": 90
+      }
+    },
+    {
+      "key": "pyrovores-1",
+      "name": "Pyrovores",
+      "models": 1,
+      "category": "Other units",
+      "points": 40,
+      "tier": {
+        "from": 3,
+        "points": 50
+      }
+    },
+    {
+      "key": "pyrovores-2",
+      "name": "Pyrovores",
+      "models": 2,
+      "category": "Other units",
+      "points": 70,
+      "tier": {
+        "from": 3,
+        "points": 80
+      }
+    },
+    {
+      "key": "pyrovores-3",
+      "name": "Pyrovores",
+      "models": 3,
+      "category": "Other units",
+      "points": 100,
+      "tier": {
+        "from": 3,
+        "points": 110
+      }
+    },
+    {
+      "key": "tyranid-warriors-with-melee-bio-weapons-3",
+      "name": "Tyranid Warriors with Melee Bio-Weapons",
+      "models": 3,
+      "category": "Other units",
+      "points": 75
+    },
+    {
+      "key": "tyranid-warriors-with-melee-bio-weapons-6",
+      "name": "Tyranid Warriors with Melee Bio-Weapons",
+      "models": 6,
+      "category": "Other units",
+      "points": 150
+    },
+    {
+      "key": "tyranid-warriors-with-ranged-bio-weapons-3",
+      "name": "Tyranid Warriors with Ranged Bio-Weapons",
+      "models": 3,
+      "category": "Other units",
+      "points": 60
+    },
+    {
+      "key": "tyranid-warriors-with-ranged-bio-weapons-6",
+      "name": "Tyranid Warriors with Ranged Bio-Weapons",
+      "models": 6,
+      "category": "Other units",
+      "points": 120
+    },
+    {
+      "key": "tyrant-guard-3",
+      "name": "Tyrant Guard",
+      "models": 3,
+      "category": "Other units",
+      "points": 80
+    },
+    {
+      "key": "tyrant-guard-6",
+      "name": "Tyrant Guard",
+      "models": 6,
+      "category": "Other units",
+      "points": 170
+    },
+    {
+      "key": "venomthropes-3",
+      "name": "Venomthropes",
+      "models": 3,
+      "category": "Other units",
+      "points": 85
+    },
+    {
+      "key": "venomthropes-6",
+      "name": "Venomthropes",
+      "models": 6,
+      "category": "Other units",
+      "points": 140
+    },
+    {
+      "key": "von-ryan-s-leapers-3",
+      "name": "Von Ryan’s Leapers",
+      "models": 3,
+      "category": "Other units",
+      "points": 55
+    },
+    {
+      "key": "leapers6",
+      "name": "Von Ryan’s Leapers",
+      "models": 6,
+      "category": "Other units",
+      "points": 105
+    },
+    {
+      "key": "zoanthropes-3",
+      "name": "Zoanthropes",
+      "models": 3,
+      "category": "Other units",
+      "points": 90
+    },
+    {
+      "key": "zoanthropes-6",
+      "name": "Zoanthropes",
+      "models": 6,
+      "category": "Other units",
+      "points": 190
+    },
+    {
+      "key": "carnifexes-1",
+      "name": "Carnifexes",
+      "models": 1,
+      "category": "Other units",
+      "points": 90
+    },
+    {
+      "key": "carnifexes-2",
+      "name": "Carnifexes",
+      "models": 2,
+      "category": "Other units",
+      "points": 180
+    },
+    {
+      "key": "exocrine",
+      "name": "Exocrine",
+      "models": 1,
+      "category": "Other units",
+      "points": 145,
+      "tier": {
+        "from": 3,
+        "points": 155
+      }
+    },
+    {
+      "key": "harpy-1",
+      "name": "Harpy",
+      "models": 1,
+      "category": "Other units",
+      "points": 175
+    },
+    {
+      "key": "harridan-1",
+      "name": "Harridan",
+      "models": 1,
+      "category": "Other units",
+      "points": 610,
+      "tier": {
+        "from": 2,
+        "points": 660
+      }
+    },
+    {
+      "key": "haruspex-1",
+      "name": "Haruspex",
+      "models": 1,
+      "category": "Other units",
+      "points": 125,
+      "tier": {
+        "from": 3,
+        "points": 135
+      }
+    },
+    {
+      "key": "hierophant-1",
+      "name": "Hierophant",
+      "models": 1,
+      "category": "Other units",
+      "points": 810,
+      "tier": {
+        "from": 2,
+        "points": 910
+      }
+    },
+    {
+      "key": "hive-crone-1",
+      "name": "Hive Crone",
+      "models": 1,
+      "category": "Other units",
+      "points": 170
+    },
+    {
+      "key": "maleceptor-1",
+      "name": "Maleceptor",
+      "models": 1,
+      "category": "Other units",
+      "points": 180,
+      "tier": {
+        "from": 3,
+        "points": 190
+      }
+    },
+    {
+      "key": "mawloc-1",
+      "name": "Mawloc",
+      "models": 1,
+      "category": "Other units",
+      "points": 130
+    },
+    {
+      "key": "assimilator",
+      "name": "Norn Assimilator",
+      "models": 1,
+      "category": "Other units",
+      "points": 250,
+      "tier": {
+        "from": 2,
+        "points": 290
+      }
+    },
+    {
+      "key": "emissary",
+      "name": "Norn Emissary",
+      "models": 1,
+      "category": "Other units",
+      "points": 250,
+      "tier": {
+        "from": 2,
+        "points": 280
+      }
+    },
+    {
+      "key": "psychophage-1",
+      "name": "Psychophage",
+      "models": 1,
+      "category": "Other units",
+      "points": 110
+    },
+    {
+      "key": "screamer",
+      "name": "Screamer-killer",
+      "models": 1,
+      "category": "Other units",
+      "points": 125,
+      "tier": {
+        "from": 3,
+        "points": 135
+      }
+    },
+    {
+      "key": "sporocyst-1",
+      "name": "Sporocyst",
+      "models": 1,
+      "category": "Other units",
+      "points": 145
+    },
+    {
+      "key": "toxicrene-1",
+      "name": "Toxicrene",
+      "models": 1,
+      "category": "Other units",
+      "points": 120
+    },
+    {
+      "key": "trygon-1",
+      "name": "Trygon",
+      "models": 1,
+      "category": "Other units",
+      "points": 135
+    },
+    {
+      "key": "tyrannofex-1",
+      "name": "Tyrannofex",
+      "models": 1,
+      "category": "Other units",
+      "points": 170,
+      "tier": {
+        "from": 3,
+        "points": 180
+      }
+    },
+    {
+      "key": "mucolid-spores-1",
+      "name": "Mucolid Spores",
+      "models": 1,
+      "category": "Other units",
+      "points": 30
+    },
+    {
+      "key": "mucolid-spores-2",
+      "name": "Mucolid Spores",
+      "models": 2,
+      "category": "Other units",
+      "points": 60
+    },
+    {
+      "key": "ripper-swarms-1",
+      "name": "Ripper Swarms",
+      "models": 1,
+      "category": "Other units",
+      "points": 30
+    },
+    {
+      "key": "ripper-swarms-2",
+      "name": "Ripper Swarms",
+      "models": 2,
+      "category": "Other units",
+      "points": 40
+    },
+    {
+      "key": "ripper-swarms-3",
+      "name": "Ripper Swarms",
+      "models": 3,
+      "category": "Other units",
+      "points": 50
+    },
+    {
+      "key": "spore-mines-3",
+      "name": "Spore Mines",
+      "models": 3,
+      "category": "Other units",
+      "points": 55
+    },
+    {
+      "key": "spore-mines-6",
+      "name": "Spore Mines",
+      "models": 6,
+      "category": "Other units",
+      "points": 110
+    },
+    {
+      "key": "raveners-5",
+      "name": "Raveners",
+      "models": 5,
+      "category": "Other units",
+      "points": 125,
+      "tier": {
+        "from": 3,
+        "points": 135
+      }
+    },
+    {
+      "key": "hyperadapted-raveners-5",
+      "name": "Hyperadapted Raveners",
+      "models": 5,
+      "category": "Other units",
+      "points": 165,
+      "tier": {
+        "from": 3,
+        "points": 175
+      },
+      "leaderTargets": [
+        "Raveners"
+      ]
+    }
+  ]
+}
