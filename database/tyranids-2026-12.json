@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "war-ledger-faction",
   "faction": "Tyranids",
-  "version": "MFM 1.7 / 2026-12-09",
+  "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 2",
   "source": "https://40k-rules.warhammer-community.com/en/tyranids",
   "units": [
     {
@@ -20,7 +20,30 @@
       "points": 140,
       "leaderTargets": [
         "Carnifexes"
-      ]
+      ],
+      "weapons": [
+        [
+          "Claws and talons — strike",
+          "Melee",
+          "6",
+          "2+",
+          "14",
+          "-3",
+          "D6+1",
+          ""
+        ],
+        [
+          "Claws and talons — sweep",
+          "Melee",
+          "12",
+          "2+",
+          "6",
+          "-1",
+          "2",
+          ""
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 21 — weapon amendment only"
     },
     {
       "key": "the-red-terror-1",
@@ -59,7 +82,21 @@
         ]
       ],
       "unique": true,
-      "profileSource": "Tyranids faction pack 1.4, pp. 7–8"
+      "profileSource": "Tyranids faction pack 1.4, pp. 7–8",
+      "reminders": [
+        [
+          "Fight",
+          "Swallow Whole",
+          "always",
+          "Against infantry, mounted or beasts, successful unmodified maw wounds are critical; each model destroyed by the maw restores up to D3+2 wounds."
+        ],
+        [
+          "Fight",
+          "Subterranean Hunter",
+          "always",
+          "At Fight phase end, if unengaged, may return to strategic reserves."
+        ]
+      ]
     },
     {
       "key": "the-swarmlord-1",
@@ -79,7 +116,20 @@
       "points": 85,
       "leaderTargets": [
         "Genestealers"
-      ]
+      ],
+      "weapons": [
+        [
+          "Broodlord claws and talons",
+          "Melee",
+          "5",
+          "2+",
+          "6",
+          "-2",
+          "3",
+          "Devastating Wounds, Twin-linked"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only"
     },
     {
       "key": "hive-tyrant-1",
@@ -169,7 +219,21 @@
         "Tyranid Warriors with Melee Bio-Weapons",
         "Tyranid Warriors with Ranged Bio-Weapons"
       ],
-      "profileSource": "Tyranids faction pack 1.4, pp. 9–10"
+      "profileSource": "Tyranids faction pack 1.4, pp. 9–10",
+      "reminders": [
+        [
+          "Any",
+          "Alpha Warrior",
+          "always",
+          "Unit weapons gain Sustained Hits 1."
+        ],
+        [
+          "Shooting",
+          "Aggressive Leader-beast",
+          "always",
+          "After enemy shooting destroys a model in this unit, it may surge up to D6 inches."
+        ]
+      ]
     },
     {
       "key": "winged-hive-tyrant-1",
@@ -223,14 +287,32 @@
       "name": "Termagants",
       "models": 10,
       "category": "Battleline",
-      "points": 55
+      "points": 55,
+      "reminders": [
+        [
+          "Movement",
+          "Skulking Horrors",
+          "always",
+          "During enemy movement, if an enemy finishes a move within 8 inches and this unit is unengaged, it may make a normal move up to D6 inches."
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 21 — ability amendment only"
     },
     {
       "key": "termagants-20",
       "name": "Termagants",
       "models": 20,
       "category": "Battleline",
-      "points": 110
+      "points": 110,
+      "reminders": [
+        [
+          "Movement",
+          "Skulking Horrors",
+          "always",
+          "During enemy movement, if an enemy finishes a move within 8 inches and this unit is unengaged, it may make a normal move up to D6 inches."
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 21 — ability amendment only"
     },
     {
       "key": "tyrannocyte-1",
@@ -287,7 +369,20 @@
       "tier": {
         "from": 3,
         "points": 90
-      }
+      },
+      "weapons": [
+        [
+          "Genestealer claws and talons",
+          "Melee",
+          "4",
+          "2+",
+          "6",
+          "-2",
+          "1",
+          ""
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only"
     },
     {
       "key": "genestealers-10",
@@ -298,7 +393,20 @@
       "tier": {
         "from": 3,
         "points": 160
-      }
+      },
+      "weapons": [
+        [
+          "Genestealer claws and talons",
+          "Melee",
+          "4",
+          "2+",
+          "6",
+          "-2",
+          "1",
+          ""
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only"
     },
     {
       "key": "hive-guard-3",
@@ -448,14 +556,32 @@
       "name": "Von Ryan’s Leapers",
       "models": 3,
       "category": "Other units",
-      "points": 55
+      "points": 55,
+      "reminders": [
+        [
+          "Charge",
+          "Pouncing Leap",
+          "always",
+          "Heroic Intervention costs 1 CP less for this unit; named repeat-use exception applies."
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 22 — ability amendment only"
     },
     {
       "key": "leapers6",
       "name": "Von Ryan’s Leapers",
       "models": 6,
       "category": "Other units",
-      "points": 105
+      "points": 105,
+      "reminders": [
+        [
+          "Charge",
+          "Pouncing Leap",
+          "always",
+          "Heroic Intervention costs 1 CP less for this unit; named repeat-use exception applies."
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 22 — ability amendment only"
     },
     {
       "key": "zoanthropes-3",
@@ -476,14 +602,120 @@
       "name": "Carnifexes",
       "models": 1,
       "category": "Other units",
-      "points": 90
+      "points": 90,
+      "weapons": [
+        [
+          "Heavy venom cannon",
+          "36\"",
+          "2",
+          "4+",
+          "12",
+          "-3",
+          "D3+3",
+          "Blast"
+        ],
+        [
+          "Stranglethorn cannon",
+          "36\"",
+          "4",
+          "4+",
+          "8",
+          "-2",
+          "2",
+          "Blast 2"
+        ],
+        [
+          "Monstrous crushing claws",
+          "Melee",
+          "4",
+          "3+",
+          "12",
+          "-3",
+          "D6+1",
+          ""
+        ],
+        [
+          "Carnifex scything talons",
+          "Melee",
+          "6",
+          "3+",
+          "9",
+          "-2",
+          "3",
+          ""
+        ],
+        [
+          "Carnifex extra scything talons",
+          "Melee",
+          "2",
+          "3+",
+          "9",
+          "-2",
+          "3",
+          "Extra Attacks"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendments only"
     },
     {
       "key": "carnifexes-2",
       "name": "Carnifexes",
       "models": 2,
       "category": "Other units",
-      "points": 180
+      "points": 180,
+      "weapons": [
+        [
+          "Heavy venom cannon",
+          "36\"",
+          "2",
+          "4+",
+          "12",
+          "-3",
+          "D3+3",
+          "Blast"
+        ],
+        [
+          "Stranglethorn cannon",
+          "36\"",
+          "4",
+          "4+",
+          "8",
+          "-2",
+          "2",
+          "Blast 2"
+        ],
+        [
+          "Monstrous crushing claws",
+          "Melee",
+          "4",
+          "3+",
+          "12",
+          "-3",
+          "D6+1",
+          ""
+        ],
+        [
+          "Carnifex scything talons",
+          "Melee",
+          "6",
+          "3+",
+          "9",
+          "-2",
+          "3",
+          ""
+        ],
+        [
+          "Carnifex extra scything talons",
+          "Melee",
+          "2",
+          "3+",
+          "9",
+          "-2",
+          "3",
+          "Extra Attacks"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendments only"
     },
     {
       "key": "exocrine",
@@ -494,7 +726,20 @@
       "tier": {
         "from": 3,
         "points": 155
-      }
+      },
+      "weapons": [
+        [
+          "Bio-plasmic cannon",
+          "36\"",
+          "D6+3",
+          "3+",
+          "10",
+          "-3",
+          "3",
+          "Blast, Heavy"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 20 — weapon amendment only"
     },
     {
       "key": "harpy-1",
@@ -570,7 +815,16 @@
       "tier": {
         "from": 2,
         "points": 290
-      }
+      },
+      "reminders": [
+        [
+          "Charge",
+          "Harpooned",
+          "always",
+          "If a monster or vehicle within 12 inches was hit by this weapon this turn, gain +2 to charge if ending engaged with that target."
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 21 — ability amendment only"
     },
     {
       "key": "emissary",
@@ -631,7 +885,20 @@
       "tier": {
         "from": 3,
         "points": 180
-      }
+      },
+      "weapons": [
+        [
+          "Rupture cannon",
+          "48\"",
+          "2",
+          "3+",
+          "18",
+          "-4",
+          "D6+6",
+          "Heavy"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 p. 21 — weapon amendment only"
     },
     {
       "key": "mucolid-spores-1",
@@ -691,7 +958,36 @@
       "tier": {
         "from": 3,
         "points": 135
-      }
+      },
+      "stats": {
+        "M": "10\"",
+        "T": "5",
+        "SV": "4+",
+        "W": "3",
+        "LD": "8+",
+        "OC": "1"
+      },
+      "weapons": [
+        [
+          "Ravener claws and talons",
+          "Melee",
+          "3",
+          "3+",
+          "5",
+          "-2",
+          "2",
+          "Twin-linked"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 pp. 11–12",
+      "reminders": [
+        [
+          "Fight",
+          "Death from Below",
+          "always",
+          "At opponent turn end, an unengaged unit may return to strategic reserves."
+        ]
+      ]
     },
     {
       "key": "hyperadapted-raveners-5",
@@ -705,6 +1001,75 @@
       },
       "leaderTargets": [
         "Raveners"
+      ],
+      "stats": {
+        "M": "10\"",
+        "T": "5",
+        "SV": "4+",
+        "W": "",
+        "LD": "",
+        "OC": "1"
+      },
+      "modelProfiles": [
+        {
+          "name": "Ravener Prime",
+          "count": 1,
+          "W": 6,
+          "LD": "7+"
+        },
+        {
+          "name": "Ravener",
+          "count": 4,
+          "W": 3,
+          "LD": "8+"
+        }
+      ],
+      "weapons": [
+        [
+          "Venom bolt",
+          "12\"",
+          "D6+3",
+          "N/A",
+          "6",
+          "-1",
+          "1",
+          "Assault, Ignores Cover, Torrent"
+        ],
+        [
+          "Prime claws and talons",
+          "Melee",
+          "6",
+          "3+",
+          "5",
+          "-2",
+          "2",
+          "Anti-Monster 5+, Anti-Vehicle 5+, Twin-linked"
+        ],
+        [
+          "Ravener heavy claws and talons",
+          "Melee",
+          "3",
+          "3+",
+          "5",
+          "-2",
+          "2",
+          "Anti-Monster 5+, Anti-Vehicle 5+, Twin-linked"
+        ]
+      ],
+      "profileSource": "Faction Pack 1.4 pp. 13–14",
+      "reminders": [
+        [
+          "Any",
+          "Alpha Invader",
+          "always",
+          "Unit weapons gain Sustained Hits 1."
+        ],
+        [
+          "Any",
+          "Hypersensory Array",
+          "always",
+          "Once per round, Rapid Ingress or Heroic Intervention for this unit costs 1 CP less; named repeat-use exception applies."
+        ]
       ]
     }
   ]
