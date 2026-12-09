@@ -180,4 +180,9 @@ const profile26=profile23;profile23=function(c){let body=profile26(c);const comp
 const sheets26=datasheets;datasheets=function(){sheets26();const keys=Object.keys(db.catalog).filter(k=>db.catalog[k].faction===list().faction);$('app').querySelectorAll('[data-sheet-name]').forEach((el,i)=>{const c=db.catalog[keys[i]];const p=document.createElement('p');p.className='muted';p.textContent=c.profileSource||'Full datasheet required';el.prepend(p);});};
 const db26=databaseManager;databaseManager=function(){db26();const p=document.createElement('section');p.className='panel';p.innerHTML='<h2>V2.6 · Datasheet coverage</h2><p>Apply the latest Tyranid pack for additional verified profiles and December weapon amendments. Missing Codex statistics are not invented. Mixed model profiles are displayed separately; manual wound allocation is required.</p>'; $('app').append(p);};
 render();
+
+/* Lictor wound correction; do not reset current battle wounds. */
+for(const c of Object.values(db.catalog)){if(c.faction==='Tyranids'&&c.name.toLowerCase()==='lictor'){c.stats={...c.stats,W:'6'};c.woundSource='11th-edition NewRecruit and Wahapedia, cross-checked 9 Dec 2026';}}
+const maxLictorFix=max251;max251=function(u){const c=db.catalog[u.key];if(c?.faction==='Tyranids'&&c.name.toLowerCase()==='lictor')return 6;return maxLictorFix(u);};
+render();
 </script></body></html>
