@@ -1,4 +1,10 @@
 {
   "schema": 1,
-  "packs": []
+  "packs": [
+    {
+      "path": "database/tyranids-2026-12.json",
+      "faction": "Tyranids",
+      "version": "MFM 1.7 / 2026-12-09"
+    }
+  ]
 }
