@@ -1,0 +1,1306 @@
+{
+  "schema": 1,
+  "kind": "war-ledger-faction",
+  "faction": "Dark Angels",
+  "version": "December 2026 starter — partial / provisional",
+  "source": "https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/",
+  "units": [
+    {
+      "key": "da-lion-el-jonson-1",
+      "name": "Lion El’Jonson",
+      "category": "Characters",
+      "models": 1,
+      "points": 385,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "MONSTER",
+        "PRIMARCH",
+        "MOBILE"
+      ],
+      "unique": true,
+      "profileSource": "Tactical Reroll numeric profile; December 2026 Warhammer Community save amendment. Other abilities incomplete.",
+      "pointSource": "Tactical Reroll 11th-edition reference; provisional pending official MFM",
+      "stats": {
+        "M": "8\"",
+        "T": "10",
+        "SV": "2+",
+        "W": "16",
+        "LD": "5+",
+        "OC": "4",
+        "INV": "4+"
+      },
+      "weapons": [
+        [
+          "Arma Luminis — bolt",
+          "18\"",
+          "4",
+          "2+",
+          "6",
+          "-2",
+          "2",
+          "Close-quarters"
+        ],
+        [
+          "Arma Luminis — plasma",
+          "18\"",
+          "2",
+          "2+",
+          "10",
+          "-3",
+          "3",
+          "Close-quarters"
+        ],
+        [
+          "Fealty — strike",
+          "Melee",
+          "8",
+          "2+",
+          "12",
+          "-4",
+          "4",
+          "Lethal Hits"
+        ],
+        [
+          "Fealty — sweep",
+          "Melee",
+          "12",
+          "2+",
+          "6",
+          "-3",
+          "2",
+          "Cleave 2, Sustained Hits 1"
+        ]
+      ],
+      "reminders": [
+        [
+          "Any",
+          "The Emperor’s Shield",
+          "once",
+          "Once per battle when attacks are allocated, use the 3+ invulnerable save option. Check official timing."
+        ]
+      ]
+    },
+    {
+      "key": "da-azrael-1",
+      "name": "Azrael",
+      "category": "Characters",
+      "models": 1,
+      "points": 150,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "INFANTRY"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet",
+      "pointSource": "Tactical Reroll 11th-edition reference; provisional pending official MFM"
+    },
+    {
+      "key": "da-belial-1",
+      "name": "Belial",
+      "category": "Characters",
+      "models": 1,
+      "points": 100,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "INFANTRY",
+        "TERMINATOR",
+        "DEATHWING"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet",
+      "pointSource": "Tactical Reroll 11th-edition reference; provisional pending official MFM"
+    },
+    {
+      "key": "da-asmodai-1",
+      "name": "Asmodai",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "INFANTRY"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ezekiel-1",
+      "name": "Ezekiel",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "INFANTRY",
+        "PSYKER"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-lazarus-1",
+      "name": "Lazarus",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "INFANTRY"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-sammael-1",
+      "name": "Sammael",
+      "category": "Characters",
+      "models": 1,
+      "points": 120,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "EPIC HERO",
+        "MOUNTED",
+        "RAVENWING"
+      ],
+      "unique": true,
+      "profileSource": "Starter catalogue — verify full datasheet",
+      "pointSource": "Tactical Reroll 11th-edition reference; provisional pending official MFM"
+    },
+    {
+      "key": "da-deathwing-knights-5",
+      "name": "Deathwing Knights",
+      "category": "Deathwing",
+      "models": 5,
+      "points": 255,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR",
+        "DEATHWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet",
+      "pointSource": "Tactical Reroll 11th-edition reference; provisional pending official MFM"
+    },
+    {
+      "key": "da-deathwing-terminator-squad-5",
+      "name": "Deathwing Terminator Squad",
+      "category": "Deathwing",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR",
+        "DEATHWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-deathwing-terminator-squad-10",
+      "name": "Deathwing Terminator Squad",
+      "category": "Deathwing",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR",
+        "DEATHWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-inner-circle-companions-3",
+      "name": "Inner Circle Companions",
+      "category": "Deathwing",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "DEATHWING",
+        "TACTICUS"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-inner-circle-companions-6",
+      "name": "Inner Circle Companions",
+      "category": "Deathwing",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "DEATHWING",
+        "TACTICUS"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ravenwing-black-knights-3",
+      "name": "Ravenwing Black Knights",
+      "category": "Ravenwing",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ravenwing-black-knights-6",
+      "name": "Ravenwing Black Knights",
+      "category": "Ravenwing",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ravenwing-command-squad-3",
+      "name": "Ravenwing Command Squad",
+      "category": "Ravenwing",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED",
+        "RAVENWING",
+        "CHARACTER"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ravenwing-darkshroud-1",
+      "name": "Ravenwing Darkshroud",
+      "category": "Ravenwing",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-land-speeder-vengeance-1",
+      "name": "Land Speeder Vengeance",
+      "category": "Ravenwing",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-nephilim-jetfighter-1",
+      "name": "Nephilim Jetfighter",
+      "category": "Ravenwing",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE",
+        "AIRCRAFT",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ravenwing-dark-talon-1",
+      "name": "Ravenwing Dark Talon",
+      "category": "Ravenwing",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE",
+        "AIRCRAFT",
+        "RAVENWING"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-captain-1",
+      "name": "Captain",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-captain-in-terminator-armour-1",
+      "name": "Captain in Terminator Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-chaplain-in-terminator-armour-1",
+      "name": "Chaplain in Terminator Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-librarian-in-terminator-armour-1",
+      "name": "Librarian in Terminator Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ancient-in-terminator-armour-1",
+      "name": "Ancient in Terminator Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-lieutenant-1",
+      "name": "Lieutenant",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-chaplain-1",
+      "name": "Chaplain",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-librarian-1",
+      "name": "Librarian",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-judiciar-1",
+      "name": "Judiciar",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-techmarine-1",
+      "name": "Techmarine",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-apothecary-1",
+      "name": "Apothecary",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-bladeguard-ancient-1",
+      "name": "Bladeguard Ancient",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-captain-with-jump-pack-1",
+      "name": "Captain with Jump Pack",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-captain-in-gravis-armour-1",
+      "name": "Captain in Gravis Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-librarian-in-phobos-armour-1",
+      "name": "Librarian in Phobos Armour",
+      "category": "Characters",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "CHARACTER",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-terminator-squad-5",
+      "name": "Terminator Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-terminator-squad-10",
+      "name": "Terminator Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-terminator-assault-squad-5",
+      "name": "Terminator Assault Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-terminator-assault-squad-10",
+      "name": "Terminator Assault Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "TERMINATOR"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-hellblaster-squad-5",
+      "name": "Hellblaster Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-hellblaster-squad-10",
+      "name": "Hellblaster Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-infernus-squad-5",
+      "name": "Infernus Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-infernus-squad-10",
+      "name": "Infernus Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-sternguard-veteran-squad-5",
+      "name": "Sternguard Veteran Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-sternguard-veteran-squad-10",
+      "name": "Sternguard Veteran Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-scout-squad-5",
+      "name": "Scout Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-scout-squad-10",
+      "name": "Scout Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-infiltrator-squad-5",
+      "name": "Infiltrator Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-infiltrator-squad-10",
+      "name": "Infiltrator Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-incursor-squad-5",
+      "name": "Incursor Squad",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-incursor-squad-10",
+      "name": "Incursor Squad",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-assault-intercessors-with-jump-packs-5",
+      "name": "Assault Intercessors with Jump Packs",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-assault-intercessors-with-jump-packs-10",
+      "name": "Assault Intercessors with Jump Packs",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-vanguard-veteran-squad-with-jump-packs-5",
+      "name": "Vanguard Veteran Squad with Jump Packs",
+      "category": "Infantry",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-vanguard-veteran-squad-with-jump-packs-10",
+      "name": "Vanguard Veteran Squad with Jump Packs",
+      "category": "Infantry",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-bladeguard-veteran-squad-3",
+      "name": "Bladeguard Veteran Squad",
+      "category": "Infantry",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-bladeguard-veteran-squad-6",
+      "name": "Bladeguard Veteran Squad",
+      "category": "Infantry",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-aggressor-squad-3",
+      "name": "Aggressor Squad",
+      "category": "Infantry",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-aggressor-squad-6",
+      "name": "Aggressor Squad",
+      "category": "Infantry",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-eradicator-squad-3",
+      "name": "Eradicator Squad",
+      "category": "Infantry",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-eradicator-squad-6",
+      "name": "Eradicator Squad",
+      "category": "Infantry",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-inceptor-squad-3",
+      "name": "Inceptor Squad",
+      "category": "Infantry",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-inceptor-squad-6",
+      "name": "Inceptor Squad",
+      "category": "Infantry",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-eliminator-squad-3",
+      "name": "Eliminator Squad",
+      "category": "Infantry",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-intercessor-squad-5",
+      "name": "Intercessor Squad",
+      "category": "Battleline",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-intercessor-squad-10",
+      "name": "Intercessor Squad",
+      "category": "Battleline",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-assault-intercessor-squad-5",
+      "name": "Assault Intercessor Squad",
+      "category": "Battleline",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-assault-intercessor-squad-10",
+      "name": "Assault Intercessor Squad",
+      "category": "Battleline",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-heavy-intercessor-squad-5",
+      "name": "Heavy Intercessor Squad",
+      "category": "Battleline",
+      "models": 5,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-heavy-intercessor-squad-10",
+      "name": "Heavy Intercessor Squad",
+      "category": "Battleline",
+      "models": 10,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFANTRY",
+        "BATTLELINE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-outrider-squad-3",
+      "name": "Outrider Squad",
+      "category": "Mounted",
+      "models": 3,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-outrider-squad-6",
+      "name": "Outrider Squad",
+      "category": "Mounted",
+      "models": 6,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-invader-atv-1",
+      "name": "Invader ATV",
+      "category": "Mounted",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MOUNTED"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-redemptor-dreadnought-1",
+      "name": "Redemptor Dreadnought",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-ballistus-dreadnought-1",
+      "name": "Ballistus Dreadnought",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-brutalis-dreadnought-1",
+      "name": "Brutalis Dreadnought",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-land-raider-1",
+      "name": "Land Raider",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-land-raider-redeemer-1",
+      "name": "Land Raider Redeemer",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-land-raider-crusader-1",
+      "name": "Land Raider Crusader",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-repulsor-1",
+      "name": "Repulsor",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-repulsor-executioner-1",
+      "name": "Repulsor Executioner",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-gladiator-lancer-1",
+      "name": "Gladiator Lancer",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-gladiator-reaper-1",
+      "name": "Gladiator Reaper",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-gladiator-valiant-1",
+      "name": "Gladiator Valiant",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-rhino-1",
+      "name": "Rhino",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-impulsor-1",
+      "name": "Impulsor",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-storm-speeder-thunderstrike-1",
+      "name": "Storm Speeder Thunderstrike",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-storm-speeder-hailstrike-1",
+      "name": "Storm Speeder Hailstrike",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-storm-speeder-hammerstrike-1",
+      "name": "Storm Speeder Hammerstrike",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    },
+    {
+      "key": "da-land-speeder-1",
+      "name": "Land Speeder",
+      "category": "Vehicles",
+      "models": 1,
+      "points": null,
+      "keywords": [
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "VEHICLE"
+      ],
+      "profileSource": "Starter catalogue — verify full datasheet"
+    }
+  ]
+}
