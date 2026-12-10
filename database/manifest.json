@@ -5,6 +5,11 @@
       "path": "database/tyranids-2026-12.json",
       "faction": "Tyranids",
       "version": "MFM 1.7 / Faction Pack 1.4 — profile revision 4"
+    },
+    {
+      "path": "database/dark-angels-2026-12.json",
+      "faction": "Dark Angels",
+      "version": "December 2026 starter — partial / provisional"
     }
   ]
 }
